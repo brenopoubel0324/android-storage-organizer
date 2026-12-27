@@ -1,0 +1,170 @@
+{
+  "version": 12,
+  "rules": [
+    {
+      "name": "SS-Biblioteca-Tablet-v1-01-Financeiro",
+      "sourceFolderPaths": [],
+      "destinationFolderPath": "/storage/emulated/0/00_Biblioteca/02_Financeiro",
+      "fileExtensions": [
+        "pdf",
+        "jpg",
+        "jpeg",
+        "png",
+        "webp",
+        "gif",
+        "heic",
+        "heif"
+      ],
+      "isEnabled": false,
+      "sortOrder": 0,
+      "schedule": null,
+      "conflictPolicy": "RENAME_SUFFIX",
+      "operationMode": "MOVE",
+      "scanSubdirectories": false,
+      "recreateDestinationSubfolders": false,
+      "filenamePattern": "(comprovante|boleto|fatura|recibo)",
+      "minAgeDays": 1,
+      "excludePatterns": [
+        "\\A\\.",
+        "\\.(crdownload|part|partial|tmp|temp|download)\\z"
+      ],
+      "isRegexPattern": true,
+      "isExcludeRegexPattern": true
+    },
+    {
+      "name": "SS-Biblioteca-Tablet-v1-02-Documentos",
+      "sourceFolderPaths": [],
+      "destinationFolderPath": "/storage/emulated/0/00_Biblioteca/01_Documentos",
+      "fileExtensions": [
+        "pdf",
+        "doc",
+        "docx",
+        "xls",
+        "xlsx",
+        "ppt",
+        "pptx",
+        "odt",
+        "ods",
+        "odp",
+        "txt",
+        "rtf",
+        "csv",
+        "epub"
+      ],
+      "isEnabled": false,
+      "sortOrder": 1,
+      "schedule": null,
+      "conflictPolicy": "RENAME_SUFFIX",
+      "operationMode": "MOVE",
+      "scanSubdirectories": false,
+      "recreateDestinationSubfolders": false,
+      "filenamePattern": null,
+      "minAgeDays": 1,
+      "excludePatterns": [
+        "\\A\\.",
+        "\\.(crdownload|part|partial|tmp|temp|download)\\z",
+        "(?s)(comprovante|boleto|fatura|recibo).*\\.(pdf|jpg|jpeg|png|webp|gif|heic|heif)\\z"
+      ],
+      "isRegexPattern": false,
+      "isExcludeRegexPattern": true
+    },
+    {
+      "name": "SS-Biblioteca-Tablet-v1-03-Midia",
+      "sourceFolderPaths": [],
+      "destinationFolderPath": "/storage/emulated/0/00_Biblioteca/05_Midia",
+      "fileExtensions": [
+        "jpg",
+        "jpeg",
+        "png",
+        "webp",
+        "gif",
+        "heic",
+        "heif",
+        "mp4",
+        "mkv",
+        "mov",
+        "webm",
+        "avi",
+        "3gp",
+        "mp3",
+        "m4a",
+        "aac",
+        "ogg",
+        "opus",
+        "wav",
+        "flac"
+      ],
+      "isEnabled": false,
+      "sortOrder": 2,
+      "schedule": null,
+      "conflictPolicy": "RENAME_SUFFIX",
+      "operationMode": "MOVE",
+      "scanSubdirectories": false,
+      "recreateDestinationSubfolders": false,
+      "filenamePattern": null,
+      "minAgeDays": 1,
+      "excludePatterns": [
+        "\\A\\.",
+        "\\.(crdownload|part|partial|tmp|temp|download)\\z",
+        "(?s)(comprovante|boleto|fatura|recibo).*\\.(pdf|jpg|jpeg|png|webp|gif|heic|heif)\\z"
+      ],
+      "isRegexPattern": false,
+      "isExcludeRegexPattern": true
+    },
+    {
+      "name": "SS-Biblioteca-Tablet-v1-04-Outros",
+      "sourceFolderPaths": [],
+      "destinationFolderPath": "/storage/emulated/0/00_Biblioteca/00_Entrada",
+      "fileExtensions": [
+        "*"
+      ],
+      "isEnabled": false,
+      "sortOrder": 3,
+      "schedule": null,
+      "conflictPolicy": "RENAME_SUFFIX",
+      "operationMode": "MOVE",
+      "scanSubdirectories": false,
+      "recreateDestinationSubfolders": false,
+      "filenamePattern": null,
+      "minAgeDays": 1,
+      "excludePatterns": [
+        "\\A\\.",
+        "\\.(crdownload|part|partial|tmp|temp|download)\\z",
+        "\\.(pdf|doc|docx|xls|xlsx|ppt|pptx|odt|ods|odp|txt|rtf|csv|epub|jpg|jpeg|png|webp|gif|heic|heif|mp4|mkv|mov|webm|avi|3gp|mp3|m4a|aac|ogg|opus|wav|flac)\\z"
+      ],
+      "isRegexPattern": false,
+      "isExcludeRegexPattern": true
+    },
+    {
+      "name": "SS-Biblioteca-Tablet-v1-05-Capturas",
+      "sourceFolderPaths": [],
+      "destinationFolderPath": "/storage/emulated/0/00_Biblioteca/04_Referencias",
+      "fileExtensions": [
+        "jpg",
+        "jpeg",
+        "png",
+        "webp",
+        "gif",
+        "heic",
+        "heif"
+      ],
+      "isEnabled": false,
+      "sortOrder": 4,
+      "schedule": null,
+      "conflictPolicy": "RENAME_SUFFIX",
+      "operationMode": "MOVE",
+      "scanSubdirectories": false,
+      "recreateDestinationSubfolders": false,
+      "filenamePattern": null,
+      "minAgeDays": 1,
+      "excludePatterns": [
+        "\\A\\.",
+        "\\.(crdownload|part|partial|tmp|temp|download)\\z"
+      ],
+      "isRegexPattern": false,
+      "isExcludeRegexPattern": true
+    }
+  ],
+  "history": [],
+  "settings": null
+}

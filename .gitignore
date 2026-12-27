@@ -1,0 +1,23 @@
+# Dados locais dos aparelhos e relatórios de inventário.
+gerados/
+**/gerados/
+local/
+**/inventario*.json
+**/inventory*.json
+**/*-LOCAL*.json
+dispositivos.csv
+
+# Pacotes de distribuição e caches.
+dist/
+*.zip
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.DS_Store
+
+# Credenciais e configuração privada.
+.env
+.env.*
+*.pem
+*.key
